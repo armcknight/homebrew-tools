@@ -1,6 +1,6 @@
 cask "work" do
-  version "1.3.0"
-  sha256 "8fa86b90539910bc3033e796a49ca4b16b3ef4901e17c14d89ef3e52d6017fed"
+  version "1.4.0"
+  sha256 "4871e815bff5c4998b7e9188032a49cff81d6f3a6459909bd8c01e095153ce09"
 
   url "https://github.com/armcknight/homebrew-tools/releases/download/work-#{version}/work-#{version}-aarch64-apple-darwin.tar.gz"
   name "work"
