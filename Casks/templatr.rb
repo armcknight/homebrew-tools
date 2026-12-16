@@ -8,8 +8,8 @@
 # The values below are placeholders. Nothing is downloadable until the first
 # release publishes the asset to this repo.
 cask "templatr" do
-  version "2.2.0"
-  sha256 "c815f08ab5ddeb80cbfc71df92b63152a87df0e707964b020f83bc9a1c7134d2"
+  version "2.3.0"
+  sha256 "0d79a4656f5fd9c1dd9a5f5d93761fea0387a481d6f080b30098732a08e52ecd"
 
   url "https://github.com/armcknight/homebrew-tools/releases/download/templatr-#{version}/templatr-#{version}-aarch64-apple-darwin.tar.gz"
   name "templatr"
