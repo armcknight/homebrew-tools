@@ -8,8 +8,8 @@
 # The values below are placeholders. Nothing is downloadable until the first
 # release publishes the asset to this repo.
 cask "superlinear" do
-  version "4.0.1"
-  sha256 "8a2401722076447fdc83860f5c410173f3cca6748e6c47dc332771ba9c8df88e"
+  version "4.1.0"
+  sha256 "f8228b93b3907901cc3bcb411038f69e2e2d05086e9b58754d8ec78d23dd9b78"
 
   url "https://github.com/armcknight/homebrew-tools/releases/download/superlinear-#{version}/superlinear-#{version}-aarch64-apple-darwin.tar.gz"
   name "superlinear"
